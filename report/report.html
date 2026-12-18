@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CSC 337 Assignment 1 Report</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #172554; font-family: Arial, sans-serif; }
+    .page { width: 210mm; min-height: 297mm; margin: 0 auto 12mm; padding: 18mm; background: white; page-break-after: always; }
+    .cover { display: flex; flex-direction: column; justify-content: center; text-align: center; }
+    .cover h1 { margin: 12mm 0 4mm; font-size: 30pt; }
+    .cover h2 { font-size: 18pt; }
+    .cover .meta { margin: 12mm auto 0; width: 130mm; text-align: left; line-height: 1.8; }
+    .links { margin-top: 10mm; padding: 6mm; border: 1px solid #cbd5e1; border-radius: 3mm; word-break: break-all; }
+    h2 { margin: 0 0 5mm; }
+    .shot { margin: 5mm 0 8mm; text-align: center; }
+    .shot img { width: 174mm; max-height: 155mm; border: 1px solid #cbd5e1; object-fit: contain; }
+    .shot .label { margin: 2mm 0 0; font-weight: 700; }
+    .description { margin: 2mm 0 0; color: #475569; line-height: 1.5; }
+    .small img { max-height: 120mm; }
+    @media print { body { background: white; } .page { margin: 0; } }
+  </style>
+</head>
+<body>
+  <main class="page cover">
+    <p>IQRA UNIVERSITY · ISLAMABAD CAMPUS</p>
+    <h1>Assignment No. 1</h1>
+    <h2>Professional Multi-Page Portfolio Website</h2>
+    <p>Web Programming Languages · CSC 337</p>
+    <div class="meta">
+      <strong>Student Name:</strong> Hammad Rafique<br>
+      <strong>Roll No:</strong> 41508<br>
+      <strong>Section:</strong> Morning 12:30<br>
+      <strong>Program:</strong> BS(CS) · 6th Semester<br>
+      <strong>Instructor:</strong> Dr. Faheem Shaukat
+    </div>
+    <div class="links">
+      <strong>GitHub Repository:</strong><br>https://github.com/hammadraf/ASSIGNMENT-01-WEB-<br><br>
+      <strong>Live Website:</strong><br>https://hammadraf.github.io/ASSIGNMENT-01-WEB-/
+    </div>
+  </main>
+
+  <section class="page">
+    <h2>1. Home — Desktop</h2>
+    <div class="shot">
+      <img src="../screenshots/home-desktop.png" alt="Home page desktop screenshot">
+      <p class="label">Figure 1: Home page at desktop width</p>
+      <p class="description">This page uses a header, navigation, semantic section and article elements, plus a footer. The external stylesheet applies a two-column hero grid, sticky header, branded cards and consistent navy, blue and white colour variables.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>2. Hobbies — Desktop</h2>
+    <div class="shot">
+      <img src="../screenshots/hobbies-desktop.png" alt="Hobbies page desktop screenshot">
+      <p class="label">Figure 2: Hobbies page at desktop width</p>
+      <p class="description">An ordered list presents hobby interests while an unordered list describes one online and one physical game. Two HTML tables present favourite hobbies and game preferences; CSS adds borders, alternate backgrounds and a hover highlight.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>3. Favourite Media — Desktop</h2>
+    <div class="shot">
+      <img src="../screenshots/media-desktop.png" alt="Favourite media desktop screenshot">
+      <p class="label">Figure 3: Favourite Media page at desktop width</p>
+      <p class="description">The left column contains social-style content and local and remote images. The right column uses embedded YouTube iframe elements. CSS Grid establishes the two-column layout and responsive spacing.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>4. Contact — Desktop</h2>
+    <div class="shot">
+      <img src="../screenshots/contact-desktop.png" alt="Contact page desktop screenshot">
+      <p class="label">Figure 4: Contact page at desktop width</p>
+      <p class="description">The contact page uses semantic sections, a description list, friend details, an embedded Google Map and an HTML form. CSS Grid splits details and form while form fields receive borders, padding and focus states.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>5. Responsive Home — 375 px</h2>
+    <div class="shot small">
+      <img src="../screenshots/home-mobile.png" alt="Home page mobile screenshot">
+      <p class="label">Figure 5: Home page at 375 px</p>
+      <p class="description">The mobile media query collapses the hero into one column and keeps navigation compact. Flexbox and responsive widths prevent horizontal overflow at phone size.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>6. Responsive Contact — 375 px</h2>
+    <div class="shot small">
+      <img src="../screenshots/contact-mobile.png" alt="Contact page mobile screenshot">
+      <p class="label">Figure 6: Contact page at 375 px</p>
+      <p class="description">The contact grid becomes a single column at 375 px. Details, friends, map and form remain readable with full-width controls and no horizontal page scrolling.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>7. Table Hover Effect</h2>
+    <div class="shot">
+      <img src="../screenshots/table-hover.png" alt="Table hover effect screenshot">
+      <p class="label">Figure 7: Hobbies table row hover state</p>
+      <p class="description">The hovered table row changes to a pale blue background using the CSS <code>tbody tr:hover</code> rule. Borders and zebra-striping keep the table readable before and after interaction.</p>
+    </div>
+  </section>
+
+  <section class="page">
+    <h2>8. Validation and Repository</h2>
+    <p>HTML and CSS must be validated with the W3C Markup and CSS validators. Repository evidence should show the file list, commit history and GitHub Pages live status.</p>
+    <p class="description">Validation links:</p>
+    <div class="links">
+      <strong>W3C HTML Validator:</strong><br>https://validator.w3.org/nu/<br><br>
+      <strong>W3C CSS Validator:</strong><br>https://jigsaw.w3.org/css-validator/
+    </div>
+  </section>
+</body>
+</html>
